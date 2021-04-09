@@ -119,7 +119,7 @@ Customization can generally be done in two ways:
 ## References
 
 - AutoREST.PowerShell Guide - <https://github.com/Azure/autorest.powershell/tree/master/docs>.
+- Contribution guide - <https://github.com/microsoftgraph/msgraph-sdk-powershell/blob/dev/CONTRIBUTING.md>.
 - Examples:
   - Complete generated module with directives - <https://github.com/microsoftgraph/msgraph-sdk-powershell/tree/dev/src/Applications/Applications>.
   - Scenario based cmdlets through code level customization - <https://github.com/microsoftgraph/msgraph-sdk-powershell/tree/dev/src/Groups/Groups/custom>.
-- Contribution guide - <https://github.com/microsoftgraph/msgraph-sdk-powershell/blob/dev/CONTRIBUTING.md>.
