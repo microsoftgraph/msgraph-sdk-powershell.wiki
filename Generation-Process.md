@@ -34,7 +34,7 @@ Once all the modules are generated, we pack them into `.nupkg` files and publish
 - Install AutoREST using npm. This requires [NodeJS](https://nodejs.org/) to be installed on your system.
 
     ``` powershell
-    npm install -g "@autorest/autorest"
+    npm install -g "autorest"
     ```
 
 - Install .NET Core SDK 2.2 or greater.
