@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Before the SDK is generated, we first capture both v1.0 and beta metadata from the Microsoft Graph service. This is captured every week and store them in [microsoftgraph/msgraph-metadata](https://github.com/microsoftgraph/msgraph-metadata) repo where it is cleaned, and injected with descriptions from [Microsoft Graph docs](https://docs.microsoft.com/en-us/graph/api/overview?toc=.%2Fref%2Ftoc.json&view=graph-rest-1.0).
+Before the SDK is generated, we first capture both v1.0 and beta metadata from the Microsoft Graph service. This is captured every week and stored in [microsoftgraph/msgraph-metadata](https://github.com/microsoftgraph/msgraph-metadata) repo where it is cleaned and injected with descriptions from [Microsoft Graph docs](https://docs.microsoft.com/en-us/graph/api/overview?toc=.%2Fref%2Ftoc.json&view=graph-rest-1.0).
 
 The clean metadata is then converted to an [OpenAPI](https://github.com/OAI/OpenAPI-Specification) document using DevX API. This produces an OpenAPI V3 document in yaml that describes all API paths in Microsoft Graph.
 
