@@ -16,7 +16,7 @@ The generated cmdlets can further be modified using customization directives. Sc
 
 Once all the modules are generated, we pack them into `.nupkg` files and publish to PowerShell Gallery.
 
-![Generation process diagram](https://raw.githubusercontent.com/microsoftgraph/msgraph-sdk-powershell/po/wikiUpdate/documentation/images/generationprocess.png)
+![Generation process diagram](https://raw.githubusercontent.com/microsoftgraph/msgraph-sdk-powershell/dev/documentation/images/generationprocess.png)
 
 ***N.B - Generating the SDK is currently limited to only Windows, but we have plans to support Linux and MacOS in the future. The SDK can however be used on any platform (Windows, Linux, or MacOS).***
 
