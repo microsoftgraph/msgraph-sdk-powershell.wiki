@@ -54,10 +54,22 @@ Once all the modules are generated, we pack them into `.nupkg` files and publish
 1. Generate `Microsoft.Graph.Authentication` module
 
     ``` powershell
-    # Builds amd runs all enabled tests.
+    # Set Environment variables required by tests
+    $env:TENANTIDENTIFIER="<Your MsGraph Tenant Identifier(GUID)>"
+    $env:CLIENTIDENTIFIER="<Identifier(GUID) to a registered Client Application in your Tenant>"
+    $env:DEFAULTUSERID="<Identifier(GUID) to a user in your MsGraph Tenant>"
+    
+    # Read a pfx file file from storage that has been added to the registered Client Application
+    $pfxFileName = "<path to *.pfx file>"
+    $pfxFileContent = Get-Content $pfxFileName -AsByteStream -Raw
+    $pfxFileContentEncoded = [convert]::ToBase64String($pfxFileContent)
+    
+    #A base64 string of a *.pfx certificate that has been added to registered Application above
+    $env:CLIENTCERTIFICATE = $pfxFileContentEncoded
+
+    # Builds and runs all enabled tests.
     \msgraph-sdk-powershell\tools\GenerateAuthenticationModule.ps1 -Build -Test
     ```
-
 2. Generate service modules
   
     Ensure modules mapping is up to date and your services’ entity set or singleton are properly mapped to a module.
