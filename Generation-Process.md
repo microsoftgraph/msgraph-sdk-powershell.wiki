@@ -100,14 +100,14 @@ Once all the modules are generated, we pack them into `.nupkg` files and publish
 
             ``` powershell
             # Builds amd runs all enabled tests
-            \msgraph-sdk-powershell\tools\GenerateModule.ps1 -Build -Test
+            \msgraph-sdk-powershell\tools\GenerateModules.ps1 -Build -Test
             ```
 
             This generates, builds, and runs all enabled tests for all the modules defined in modules mapping config file and can take several hours.
         - Optionally, you can generate the modules that you are interested in by specifying an array of module names to `-ModulesToGenerate` parameter when running `GenerateModule.ps1`:
 
             ``` powershell
-            \msgraph-sdk-powershell\tools\GenerateModule.ps1 -Build -Test –ModulesToGenerate "Users", "DeviceManagement.Administration"
+            \msgraph-sdk-powershell\tools\GenerateModules.ps1 -Build -Test –ModulesToGenerate "Users", "DeviceManagement.Administration"
             ```
 
 3. Generate `Microsoft.Graph` module (meta/roll-up module)
