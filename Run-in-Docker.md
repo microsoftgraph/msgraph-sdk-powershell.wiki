@@ -7,7 +7,7 @@ Our docker images ship with Microsoft Graph PowerShell preinstalled. This articl
     ```
 2. Run the Microsoft Graph PowerShell container in interactive mode.
     ``` console
-    docker run -it mcr.microsoft.com/microsoftgraph/powershell pwsh
+    docker run -it mcr.microsoft.com/microsoftgraph/powershell
     ```
 #### Remove image when no longer needed
 ``` console
