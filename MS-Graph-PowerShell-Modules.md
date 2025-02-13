@@ -97,7 +97,7 @@ Module Name                             | PowerShell Gallery Link
 [MgGallery]:                              https://www.powershellgallery.com/packages/Microsoft.Graph/
 [AuthenticationGallery]:                  https://www.powershellgallery.com/packages/Microsoft.Graph.Authentication/
 [ApplicationsGallery]:                    https://www.powershellgallery.com/packages/Microsoft.Graph.Applications
-[BackupRestore]:                          https://www.powershellgallery.com/packages/Microsoft.Graph.BackupRestore
+[BackupRestoreGallery]:                   https://www.powershellgallery.com/packages/Microsoft.Graph.BackupRestore
 [BookingsGallery]:                        https://www.powershellgallery.com/packages/Microsoft.Graph.Bookings
 [CalendarGallery]:                        https://www.powershellgallery.com/packages/Microsoft.Graph.Calendar
 [ChangeNotificationsGallery]:             https://www.powershellgallery.com/packages/Microsoft.Graph.ChangeNotifications
