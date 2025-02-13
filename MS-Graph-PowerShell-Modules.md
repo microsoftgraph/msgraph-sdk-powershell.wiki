@@ -12,6 +12,7 @@ Module Name                             | PowerShell Gallery Link
 --------------------------------------- | -----------------------
 `Authentication`                        | [![Authentication]][AuthenticationGallery]
 `Applications`                          | [![Applications]][ApplicationsGallery]
+`BackupRestore`                         | [![BackupRestore]][BackupRestoreGallery]
 `Bookings`                              | [![Bookings]][BookingsGallery]
 `Calendar`                              | [![Calendar]][CalendarGallery]
 `ChangeNotifications`                   | [![ChangeNotifications]][ChangeNotificationsGallery]
@@ -54,6 +55,7 @@ Module Name                             | PowerShell Gallery Link
 [Mg]:                               https://img.shields.io/powershellgallery/v/Microsoft.Graph.svg?style=flat-square&label=Microsoft.Graph
 [Authentication]:                   https://img.shields.io/powershellgallery/v/Microsoft.Graph.Authentication.svg?style=flat-square&label=Microsoft.Graph.Authentication
 [Applications]:                     https://img.shields.io/powershellgallery/v/Microsoft.Graph.Applications.svg?style=flat-square&label=Microsoft.Graph.Applications
+[BackupRestore]:                         https://img.shields.io/powershellgallery/v/Microsoft.Graph.BackupRestore.svg?style=flat-square&label=Microsoft.Graph.BackupRestore
 [Bookings]:                         https://img.shields.io/powershellgallery/v/Microsoft.Graph.Bookings.svg?style=flat-square&label=Microsoft.Graph.Bookings
 [Calendar]:                         https://img.shields.io/powershellgallery/v/Microsoft.Graph.Calendar.svg?style=flat-square&label=Microsoft.Graph.Calendar
 [ChangeNotifications]:              https://img.shields.io/powershellgallery/v/Microsoft.Graph.ChangeNotifications.svg?style=flat-square&label=Microsoft.Graph.ChangeNotifications
@@ -95,6 +97,7 @@ Module Name                             | PowerShell Gallery Link
 [MgGallery]:                              https://www.powershellgallery.com/packages/Microsoft.Graph/
 [AuthenticationGallery]:                  https://www.powershellgallery.com/packages/Microsoft.Graph.Authentication/
 [ApplicationsGallery]:                    https://www.powershellgallery.com/packages/Microsoft.Graph.Applications
+[BackupRestore]:                          https://www.powershellgallery.com/packages/Microsoft.Graph.BackupRestore
 [BookingsGallery]:                        https://www.powershellgallery.com/packages/Microsoft.Graph.Bookings
 [CalendarGallery]:                        https://www.powershellgallery.com/packages/Microsoft.Graph.Calendar
 [ChangeNotificationsGallery]:             https://www.powershellgallery.com/packages/Microsoft.Graph.ChangeNotifications
